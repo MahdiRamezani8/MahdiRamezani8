@@ -6,8 +6,7 @@ I'm Mahdi, a 19-year-old Front-End Developer.
 My interest in computers began when I was 13, starting with
 Photoshop and other Adobe tools. Over time, I explored web
 development and gradually expanded my skills in JavaScript.
-I'm currently studying Software Engineering at Shamsipour
-University and besides that I'm Learning on Python, FastAPI, React.Js and Next.Js.
+I'm currently pursuing a degree in Software Engineering at Shamsipour University. Alongside my studies, I'm learning Python, FastAPI, React.js, and Next.js.
 
 ## 🛠 Skills
 [![My Skills](https://skillicons.dev/icons?i=js,react,redux,nextjs,html,css,git,github,ps,tailwind,scss,python,fastapi)](https://skillicons.dev)
